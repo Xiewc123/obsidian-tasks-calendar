@@ -1,0 +1,10 @@
+{
+  "id": "task-calendar",
+  "name": "日程",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "使用 Dataview 在日程视图中展示任务。",
+  "author": "",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
